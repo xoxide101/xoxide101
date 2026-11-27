@@ -70,35 +70,35 @@ _Documents, slides, PDF, photos, vector, CAD, film and sound: the ArtCraft apps 
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="shots/wordcraft.png" width="420" alt="WordCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📝 WordCraft</b></a><br><sub>Documents</sub></td>
-<td width="50%" valign="top"><img src="shots/deckcraft.png" width="420" alt="DeckCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🖥 DeckCraft</b></a><br><sub>Slides</sub></td>
+<td width="50%" valign="top"><img src="shots/wordcraft.png" width="420" alt="WordCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📝 WordCraft</b></a><br><sub>Word processing and documents</sub></td>
+<td width="50%" valign="top"><img src="shots/deckcraft.png" width="420" alt="DeckCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🖥 DeckCraft</b></a><br><sub>Presentations and slide decks</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/pdfcraft.png" width="420" alt="PdfCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📄 PdfCraft</b></a><br><sub>PDF</sub></td>
-<td width="50%" valign="top"><img src="shots/photocraft.png" width="420" alt="PhotoCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📷 PhotoCraft</b></a><br><sub>Photos</sub></td>
+<td width="50%" valign="top"><img src="shots/pdfcraft.png" width="420" alt="PdfCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📄 PdfCraft</b></a><br><sub>Reading, organizing and protecting PDFs</sub></td>
+<td width="50%" valign="top"><img src="shots/photocraft.png" width="420" alt="PhotoCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📷 PhotoCraft</b></a><br><sub>Image editing: layers, masks, type and real PSD files</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/vectorcraft.png" width="420" alt="VectorCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>✒ VectorCraft</b></a><br><sub>Vector drawing</sub></td>
-<td width="50%" valign="top"><img src="shots/designcraft.png" width="420" alt="DesignCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>✏ DesignCraft</b></a><br><sub>Design</sub></td>
+<td width="50%" valign="top"><img src="shots/vectorcraft.png" width="420" alt="VectorCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>✒ VectorCraft</b></a><br><sub>Vector illustration</sub></td>
+<td width="50%" valign="top"><img src="shots/designcraft.png" width="420" alt="DesignCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>✏ DesignCraft</b></a><br><sub>Page layout and publishing</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/gridcraft.png" width="420" alt="GridCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>▦ GridCraft</b></a><br><sub>Grids and sheets</sub></td>
-<td width="50%" valign="top"><img src="shots/cadcraft.png" width="420" alt="CADCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📐 CADCraft</b></a><br><sub>CAD</sub></td>
+<td width="50%" valign="top"><img src="shots/gridcraft.png" width="420" alt="GridCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>▦ GridCraft</b></a><br><sub>Spreadsheets and data</sub></td>
+<td width="50%" valign="top"><img src="shots/cadcraft.png" width="420" alt="CADCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>📐 CADCraft</b></a><br><sub>Computer-aided design</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/figcraft.png" width="420" alt="FigCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🧩 FigCraft</b></a><br><sub>Figures</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/xoxide101/artcraft"><b>✨ EffectCraft</b></a><br><sub>Effects</sub></td>
+<td width="50%" valign="top"><img src="shots/figcraft.png" width="420" alt="FigCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🧩 FigCraft</b></a><br><sub>Interface design and prototyping</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/xoxide101/artcraft"><b>✨ EffectCraft</b></a><br><sub>Motion graphics and visual effects</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/filmcraft.png" width="420" alt="FilmCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🎬 FilmCraft</b></a><br><sub>Film</sub></td>
-<td width="50%" valign="top"><img src="shots/soundcraft.png" width="420" alt="SoundCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🎵 SoundCraft</b></a><br><sub>Sound</sub></td>
+<td width="50%" valign="top"><img src="shots/filmcraft.png" width="420" alt="FilmCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🎬 FilmCraft</b></a><br><sub>Video editing, color and sound</sub></td>
+<td width="50%" valign="top"><img src="shots/soundcraft.png" width="420" alt="SoundCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🎵 SoundCraft</b></a><br><sub>Audio recording and editing</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/xoxide101/artcraft"><b>💡 LightCraft</b></a><br><sub>Lighting</sub></td>
-<td width="50%" valign="top"><img src="shots/materialcraft.png" width="420" alt="MaterialCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🧱 MaterialCraft</b></a><br><sub>Materials</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/xoxide101/artcraft"><b>💡 LightCraft</b></a><br><sub>Photo library and raw development</sub></td>
+<td width="50%" valign="top"><img src="shots/materialcraft.png" width="420" alt="MaterialCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🧱 MaterialCraft</b></a><br><sub>Procedural material design</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="shots/texturecraft.png" width="420" alt="TextureCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🪵 TextureCraft</b></a><br><sub>Textures</sub></td>
+<td width="50%" valign="top"><img src="shots/texturecraft.png" width="420" alt="TextureCraft"><br><a href="https://github.com/xoxide101/artcraft"><b>🪵 TextureCraft</b></a><br><sub>3D texture painting</sub></td>
 </tr>
 </table>
 
