@@ -3,10 +3,10 @@ import json, os
 H = r'C:\Users\raver'; HERE = os.path.dirname(os.path.abspath(__file__))
 PUBLIC = {'3dcraft', 'ataricraft', 'barcodecraft', 'clipartcraft', 'datacraft', 'imagecraft', 'labelcraft', 'logocraft', 'presscraft', 'shiftcraft', 'sitecraft', 'versecraft', 'craftapi', 'craft-models'}
 ARTCRAFT_REPO = 'https://github.com/xoxide101/artcraft'
-GROUPS = ['Your account and everyday', 'Make and design', 'ArtCraft studio', 'Data, AI and building', 'Play and stories']
+GROUPS = ['Your account and everyday', 'Make and design', 'ArtCraft Studio', 'Data, AI and building', 'Play and stories']
 BLURB = {'Your account and everyday': 'One Craft account for all of it: mail, files, calendars, schedules and a box of mini tools, kept on your own server.',
          'Make and design': 'Labels, logos, seals, signs, clip art, pictures, barcodes, web sites and 3D titles.',
-         'ArtCraft studio': 'Documents, slides, PDF, photos, vector, CAD, film and sound: the ArtCraft apps with the Craft bar round them.',
+         'ArtCraft Studio': 'Documents, slides, PDF, photos, vector, CAD, film and sound: the ArtCraft apps with the Craft bar round them.',
          'Data, AI and building': 'Databases and the sites made from them, language models on your own machines, and the command layer for people and AI.',
          'Play and stories': 'Atari 8-bit consoles and tools, and a story engine for worlds.'}
 apps = []
@@ -48,7 +48,7 @@ for g in GROUPS:
     for i in range(0, len(list_), 2):
         out.append('<tr>\n')
         for x in list_[i:i + 2]:
-            link = f'https://github.com/xoxide101/{x["id"]}' if x['id'] in PUBLIC else (ARTCRAFT_REPO if g == 'ArtCraft studio' else '')
+            link = f'https://github.com/xoxide101/{x["id"]}' if x['id'] in PUBLIC else (ARTCRAFT_REPO if g == 'ArtCraft Studio' else '')
             name = f'<a href="{link}"><b>{x["icon"]} {x["name"]}</b></a>' if link else f'<b>{x["icon"]} {x["name"]}</b> <sub>(private for now)</sub>'
             pic = f'<img src="shots/{x["id"]}.png" width="420" alt="{x["name"]}"><br>' if x['shot'] else ''
             out.append(f'<td width="50%" valign="top">{pic}{name}<br><sub>{x.get("about", "")}</sub></td>\n')

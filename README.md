@@ -64,7 +64,7 @@ _Labels, logos, seals, signs, clip art, pictures, barcodes, web sites and 3D tit
 </tr>
 </table>
 
-## ArtCraft studio
+## ArtCraft Studio
 
 _Documents, slides, PDF, photos, vector, CAD, film and sound: the ArtCraft apps with the Craft bar round them._
 
