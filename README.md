@@ -12,9 +12,17 @@
 
 ---
 
-### 👋 Hi, I'm xoxide101
+<!-- Intro updated Dec 2026. Note: make-readme.py still holds the older intro; copy this block into it before running the script again. -->
 
-I started out on Fortran, GFA BASIC and the Atari, and I never stopped wanting to make things. These days I bring the ideas and the direction, and I build them with an AI partner at the keyboard beside me.
+### 👋 Hi, I'm Jeff
+
+**Full-Stack SaaS Engineer** · AI-driven application development · local-first platforms and shared engines
+
+From humble beginnings: I started out on Fortran, GFA BASIC and the Atari, and I never stopped wanting to make things. Since 1993 I've run my own solo technology company under the names 4next, ISFX, NET-2NET, NEX-IS and now **AIOCASA**, alongside 30+ years in IT leadership, networks and enterprise systems. These days I bring the ideas and the direction, and I build them with an AI partner at the keyboard beside me.
+
+**The mission:** tools that work wherever you are, on whatever you have. Students, teachers, small businesses, firms, individuals and home-lab builders get the everyday tools that were missing (diagrams, whiteboards, mind maps, network maps and more) on any operating system, on their own hardware, with their files kept where they choose. People and AI assistants such as Copilot, Gemini and Claude can work in the same tools side by side.
+
+My notes have always been a mess: bad spelling, worse handwriting, ideas everywhere. So I build tools that work *with* the mess, not against it. Try **[SynCraft](https://xoxide101.github.io/syncraft/)** live in your browser. 📫 inquiry@isfx.net · 🌐 isfx.net
 
 Craft Suites is what came out of it: a family of apps that run in any browser from your own server. They share one account and one look, they all open from the **Craft Hub** (a launcher that finds every app by itself), and every tool can be used by a person or by an AI in the same way.
 
